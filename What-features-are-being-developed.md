@@ -1,8 +1,8 @@
 ## In Development
   
-* Simplify curveness setting and change it to be dependency property (i.e. dynamic allowing users to change it) 
+* Simplify curveness setting and change it to be dependency property (i.e. dynamic allowing users to change it) done
 
-* Change NodeBrush to be dependency property (i.e. dynamic allowing users to change it)   
+* Change NodeBrush to be dependency property (i.e. dynamic allowing users to change it) done
 
 * Error data capture (exception and alert)
 
