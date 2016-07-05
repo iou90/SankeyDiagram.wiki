@@ -1,8 +1,8 @@
 ## In Development
   
-* Simplify curveness setting and change it to be dependency property (i.e. dynamic allowing users to change it) done
+* Simplify curveness setting and change it to be dependency property (i.e. dynamic allowing users to change it) // done
 
-* Change NodeBrush to be dependency property (i.e. dynamic allowing users to change it) done
+* Change NodeBrush to be dependency property (i.e. dynamic allowing users to change it) // done
 
 * Error data capture (exception and alert)
 
@@ -12,7 +12,7 @@
 
 * Animations (triggered by data changing or highlighting) 
 
-* Adaptive layout
+* Adaptive layout // done
 
 ## Under consideration
 
