@@ -6,7 +6,7 @@
 
 * Error data capture (exception and alert)
 
-* Display link and node detail data when it is highlight
+* Display link and node detail data (tooltip) when it is highlight // done
 
 ## Preview
 
